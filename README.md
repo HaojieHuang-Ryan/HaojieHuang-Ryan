@@ -1,4 +1,6 @@
-<h2 align="center">Hi, I'm Ryan (Haojie Huang) 👋</h2>
+<p align="center">
+  <img src="assets/readme/hero.svg" width="100%" alt="Ryan Huang (Haojie Huang), software engineer in Shenzhen, China. A Git graph shows agent branches merging into main and shipping GitDeck v0.1.0.">
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=640&lines=Shipping+real+products+with+AI+agents;Based+in+Shenzhen%2C+Guangdong%2C+China" alt="Shipping real products with AI agents. Based in Shenzhen, Guangdong, China.">
@@ -28,11 +30,6 @@ Early university projects are in my [repositories](https://github.com/HaojieHuan
 <br>
 
 📫 How to reach me:
-
-<p>
-  <a href="mailto:haojiehuang139@gmail.com"><img src="https://img.shields.io/badge/Email-haojiehuang139%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email: haojiehuang139@gmail.com"></a>
-  <img src="https://img.shields.io/badge/WeChat-Epsilon______-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat: Epsilon___">
-</p>
 
 - 📧 Email: haojiehuang139@gmail.com
 - 💬 WeChat: `Epsilon___`
