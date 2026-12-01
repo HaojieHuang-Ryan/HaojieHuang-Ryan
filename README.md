@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/readme/hero.svg" width="100%" alt="Ryan Huang (Haojie Huang), software engineer in Shenzhen, China. A Git graph shows agent branches merging into main and shipping GitDeck v0.1.0.">
-</p>
+<h2 align="center">Hi, I'm Ryan (Haojie Huang) 👋</h2>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=640&lines=Shipping+real+products+with+AI+agents;Based+in+Shenzhen%2C+Guangdong%2C+China" alt="Shipping real products with AI agents. Based in Shenzhen, Guangdong, China.">

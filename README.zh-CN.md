@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/readme/hero.svg" width="100%" alt="Ryan Huang（Haojie Huang），坐标中国深圳的软件工程师。右侧的 Git 提交图展示多个 agent 分支合并回 main，并发布 GitDeck v0.1.0。">
-</p>
+<h2 align="center">你好，我是 Ryan（Haojie Huang）👋</h2>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=640&lines=%E5%92%8C+AI+%E4%B8%80%E8%B5%B7%E5%81%9A%E7%9C%9F%E6%AD%A3%E6%9C%89%E4%BA%BA%E7%94%A8%E7%9A%84%E4%BA%A7%E5%93%81;%E5%9D%90%E6%A0%87%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B9%BF%E4%B8%9C%E6%B7%B1%E5%9C%B3" alt="和 AI 一起做真正有人用的产品。坐标：中国广东深圳。">
