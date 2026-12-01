@@ -19,14 +19,16 @@
 
 ## 🛠 业余做的小工具
 
-- [GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck)：原生 macOS Git 工作台，一眼看清多个仓库的状态，有风险的操作都能先预览、可撤回。[下载](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest)
-- [骏颖机械官网](https://dgjunying.cn/zh)：为东莞一家小微制造企业做的中英双语官网，有产品展示、机型配置器和在线询盘。
-- [心声 24 小时热评](https://github.com/HaojieHuang-Ryan/Xingsheng)：油猴脚本，自动加载论坛当天的热门评论，按帖子分组，并记录读过哪些。
-- 个人服务器运维后台：自建的管理后台，管理订阅、统计流量，并定时做健康检查。
+| 项目 | 简介 |
+| --- | --- |
+| [GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck) | 原生 macOS Git 工作台，一眼看清多个仓库的状态，有风险的操作都能先预览、可撤回。[下载](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest) |
+| [骏颖机械官网](https://dgjunying.cn/zh) | 为东莞一家小微制造企业做的中英双语官网，有产品展示、机型配置器和在线询盘。 |
+| [心声 24 小时热评](https://github.com/HaojieHuang-Ryan/Xingsheng) | 油猴脚本，自动加载论坛当天的热门评论，按帖子分组，并记录读过哪些。 |
+| 个人服务器运维后台 | 自建的管理后台，管理订阅、统计流量，并定时做健康检查。 |
 
 大学早期的项目放在我的 [仓库列表](https://github.com/HaojieHuang-Ryan?tab=repositories) 里。
 
-## 📫 联系我
+📫 联系方式：
 
 <p>
   <a href="mailto:haojiehuang139@gmail.com"><img src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-haojiehuang139%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="邮箱：haojiehuang139@gmail.com"></a>
