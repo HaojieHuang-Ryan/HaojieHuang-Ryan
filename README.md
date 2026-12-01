@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Ryan (Haojie Huang) 👋</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=640&lines=I+build+practical+software+with+AI+coding+agents;Native+macOS+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Python;SFU+Computing+Science+%C2%B7+Vancouver" alt="I build practical software with AI coding agents. Native macOS, Rust, TypeScript, Python. SFU Computing Science, Vancouver.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=640&lines=Shipping+real+products+with+AI+agents;Based+in+Guangdong%2C+China" alt="Shipping real products with AI agents. Based in Guangdong, China.">
 </p>
 
 <p align="center">
@@ -10,33 +10,32 @@
 
 ---
 
-I studied Computing Science at SFU. These days I use AI coding agents to build
-software that people actually use: my family's factory website, and the developer
-tools I rely on every day.
+I pick whatever tools fit the job and build with AI coding agents. The goal is
+software people actually use: at work, for small businesses, and for myself.
 
-## 🛠 What I'm building
+## 💼 2026 · AI startup
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Junying Machinery](https://dgjunying.cn/en)** <br> 🌐 [dgjunying.cn](https://dgjunying.cn/en) | The official website of my family's factory in Dongguan, which makes polyurethane foaming machines and production lines. It is bilingual (Chinese/English) and has a product catalog, application scenarios, a machine configurator, and an online inquiry form with an admin page. It was my first project of the vibe-coding era, and I handled everything from content to deployment. | Next.js · React · TypeScript · Tailwind · nginx |
-| **[GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck)** | A native Git workbench for Apple Silicon Macs that I use every day. Repo Radar shows several repositories at a glance. Risky operations (rebase, squash, force push) are previewed and confirmed first, and always leave a recovery ref. | Swift · AppKit · Rust |
+In 2026 I worked at an AI startup that builds a social media operations platform,
+with **about 3,000 contributions** to the company's private repositories. GitHub
+counts them in the contribution graph below as private contributions.
+
+## 🛠 Side projects
+
+| Project | What it is |
+| --- | --- |
+| **[Junying Machinery](https://dgjunying.cn/en)** <br> 🌐 [dgjunying.cn](https://dgjunying.cn/en) | The official website of a small manufacturing business in Dongguan that makes polyurethane foaming machines and production lines. It is bilingual (Chinese/English) and has a product catalog, application scenarios, a machine configurator, and an online inquiry form with an admin page. It was my first project of the vibe-coding era, and I handled everything from content to deployment. |
+| **[GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck)** <br> 📦 [Download](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest) | A native Git workbench for Apple Silicon Macs that I use every day. Repo Radar shows several repositories at a glance. Risky operations (rebase, squash, force push) are previewed and confirmed first, and always leave a recovery ref. |
 
 <details>
 <summary><strong>Earlier work (SFU coursework)</strong></summary>
 
 - [Quantum_Gaming](https://github.com/HaojieHuang-Ryan/Quantum_Gaming): a minesweeper-style game that uses quantum gates for its randomness and runs on IBM Quantum or the Qiskit simulator
 - [WooHooSchedule-APP](https://github.com/HaojieHuang-Ryan/WooHooSchedule-APP): an Android to-do and schedule app (CMPT 362 group project)
-- [MyRuns](https://github.com/HaojieHuang-Ryan/MyRuns) and [StressMeter](https://github.com/HaojieHuang-Ryan/StressMeter): Android apps in Kotlin
-- [Brain_Tumor_Detection](https://github.com/HaojieHuang-Ryan/Brain_Tumor_Detection): brain tumor object detection built on MMDetection (PyTorch)
-- [LZW-Coding](https://github.com/HaojieHuang-Ryan/LZW-Coding), [2D-Discrete-Cosine-Transform](https://github.com/HaojieHuang-Ryan/2D-Discrete-Cosine-Transform), [TIFF-Reader](https://github.com/HaojieHuang-Ryan/TIFF-Reader): multimedia coursework in Java
+- [MyRuns](https://github.com/HaojieHuang-Ryan/MyRuns) and [StressMeter](https://github.com/HaojieHuang-Ryan/StressMeter): Android apps
+- [Brain_Tumor_Detection](https://github.com/HaojieHuang-Ryan/Brain_Tumor_Detection): brain tumor object detection built on MMDetection
+- [LZW-Coding](https://github.com/HaojieHuang-Ryan/LZW-Coding), [2D-Discrete-Cosine-Transform](https://github.com/HaojieHuang-Ryan/2D-Discrete-Cosine-Transform), [TIFF-Reader](https://github.com/HaojieHuang-Ryan/TIFF-Reader): multimedia coursework
 
 </details>
-
-## 🧰 Tech I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=swift,rust,ts,nextjs,react,tailwind,python,kotlin,linux,nginx" alt="Swift, Rust, TypeScript, Next.js, React, Tailwind CSS, Python, Kotlin, Linux, nginx">
-</p>
 
 ## 📫 Contact
 
@@ -47,4 +46,4 @@ tools I rely on every day.
 
 - 📧 Email: haojiehuang139@gmail.com
 - 💬 WeChat: `Epsilon___`
-- 📍 Vancouver, Canada
+- 📍 Guangdong, China 🇨🇳
