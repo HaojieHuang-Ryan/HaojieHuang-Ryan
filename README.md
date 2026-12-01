@@ -10,8 +10,9 @@
 
 ---
 
-I pick whatever tools fit the job and build with AI coding agents. The goal is
-software people actually use: at work, for small businesses, and for myself.
+I'm a software engineer. I pick whatever tools fit the job and build with AI
+coding agents. What I care about is software that people actually use, and that
+keeps working after it ships.
 
 ## 💼 2026 · AI startup
 
@@ -19,23 +20,47 @@ In 2026 I worked at an AI startup that builds a social media operations platform
 with **about 3,000 contributions** to the company's private repositories. GitHub
 counts them in the contribution graph below as private contributions.
 
-## 🛠 Side projects
+## 🛠 Built on the side
 
-| Project | What it is |
-| --- | --- |
-| **[Junying Machinery](https://dgjunying.cn/en)** <br> 🌐 [dgjunying.cn](https://dgjunying.cn/en) | The official website of a small manufacturing business in Dongguan that makes polyurethane foaming machines and production lines. It is bilingual (Chinese/English) and has a product catalog, application scenarios, a machine configurator, and an online inquiry form with an admin page. It was my first project of the vibe-coding era, and I handled everything from content to deployment. |
-| **[GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck)** <br> 📦 [Download](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest) | A native Git workbench for Apple Silicon Macs that I use every day. Repo Radar shows several repositories at a glance. Risky operations (rebase, squash, force push) are previewed and confirmed first, and always leave a recovery ref. |
+Small tools I built because a real problem kept getting in my way.
 
-<details>
-<summary><strong>Earlier work (SFU coursework)</strong></summary>
+**[GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck)** · native macOS Git workbench ·
+[📦 Download](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest)
+- *Problem:* with many agents working in parallel worktrees, I needed to see
+  many repositories at a glance, and to run rebases and force pushes without
+  fear of losing work.
+- *Built:* an AppKit app with a Rust core. Repo Radar tabs show every repository's
+  state. Each risky command shows a preview, asks for confirmation and leaves a
+  recovery ref.
+- *Result:* my daily Git client. Releases are built and published by GitHub Actions.
 
-- [Quantum_Gaming](https://github.com/HaojieHuang-Ryan/Quantum_Gaming): a minesweeper-style game that uses quantum gates for its randomness and runs on IBM Quantum or the Qiskit simulator
-- [WooHooSchedule-APP](https://github.com/HaojieHuang-Ryan/WooHooSchedule-APP): an Android to-do and schedule app (CMPT 362 group project)
-- [MyRuns](https://github.com/HaojieHuang-Ryan/MyRuns) and [StressMeter](https://github.com/HaojieHuang-Ryan/StressMeter): Android apps
-- [Brain_Tumor_Detection](https://github.com/HaojieHuang-Ryan/Brain_Tumor_Detection): brain tumor object detection built on MMDetection
-- [LZW-Coding](https://github.com/HaojieHuang-Ryan/LZW-Coding), [2D-Discrete-Cosine-Transform](https://github.com/HaojieHuang-Ryan/2D-Discrete-Cosine-Transform), [TIFF-Reader](https://github.com/HaojieHuang-Ryan/TIFF-Reader): multimedia coursework
+**[Junying Machinery website](https://dgjunying.cn/en)** · 🌐 dgjunying.cn
+- *Problem:* a small manufacturing business in Dongguan, which makes polyurethane
+  foaming machines, needed one place to show its products to buyers at home and
+  abroad and to collect their inquiries.
+- *Built:* a bilingual (Chinese/English) site with a product catalog, application
+  scenarios, a machine configurator, an inquiry form and an admin page. I did
+  everything from content to deployment and rollback.
+- *Result:* live in production. It was my first project of the vibe-coding era.
 
-</details>
+**[Xinsheng 24h Hot Comments](https://github.com/HaojieHuang-Ryan/Xingsheng)** · Tampermonkey userscript
+- *Problem:* a forum's "24-hour hot comments" page loaded only part of the comments,
+  mixed posts together and gave no way to track what I had already read.
+- *Built:* a zero-dependency script. It loads everything, groups comments by post,
+  sorts them by likes, and adds a table of contents with read tracking.
+- *Result:* the whole day's discussion in a single pass.
+
+**Personal server console** · self-hosted, code kept private
+- *Problem:* keeping a small subscription service on my own VPS healthy meant
+  logging in over SSH to check services, traffic and exit quality by hand.
+- *Built:* an admin console with user and subscription management, traffic
+  analytics, exit-quality probes, and scheduled health checks that restart
+  failed services automatically.
+- *Result:* problems show up on one dashboard, and common failures recover through automatic restarts.
+
+<p><img src="assets/server-console.png" width="100%" alt="Admin console overview: daily traffic, active users, a 24-hour traffic chart, exit quality for five lines, and a health alert banner"></p>
+
+Early university projects are in my [repositories](https://github.com/HaojieHuang-Ryan?tab=repositories).
 
 ## 📫 Contact
 
