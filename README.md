@@ -14,10 +14,6 @@ I'm a software engineer. I pick whatever tools fit the job and build with AI
 coding agents. What I care about is software that people actually use, and that
 keeps working after it ships.
 
-## 💼 2026 · AI startup
-
-Worked at an AI startup building a social media operations platform, with about 3,000 contributions to its private repositories (counted as private contributions in the graph below).
-
 ## 🛠 Built on the side
 
 | Project | What it does |
@@ -28,6 +24,8 @@ Worked at an AI startup building a social media operations platform, with about 
 | Personal server console | A self-hosted admin console for subscriptions, traffic stats and automatic health checks. |
 
 Early university projects are in my [repositories](https://github.com/HaojieHuang-Ryan?tab=repositories).
+
+<br>
 
 📫 How to reach me:
 
