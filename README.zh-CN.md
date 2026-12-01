@@ -15,39 +15,14 @@
 
 ## 💼 2026 · AI 创业公司
 
-2026 年在一家 AI 创业公司工作，公司做社交媒体运营平台。这一年在公司私有仓库里有
-**约 3,000 次贡献**，在下方 GitHub 贡献图里计为“私有贡献”（private contributions）。
+在一家做社交媒体运营平台的 AI 创业公司工作，在公司私有仓库里有约 3,000 次贡献（在下方贡献图中计为私有贡献）。
 
 ## 🛠 业余做的小工具
 
-都是被某个真实问题反复绊住之后，顺手做出来的。
-
-**[GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck)** · 原生 macOS Git 工作台 ·
-[📦 下载](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest)
-- *问题*：多个 Agent 在不同 worktree 里并行开发，我需要一眼看清多个仓库的状态，
-  并且敢放心地做 Rebase、强推而不怕丢代码。
-- *做了什么*：AppKit 界面 + Rust 核心。Repo Radar 页签展示每个仓库的状态；有风险的命令都会先预览、
-  再确认，并留下恢复引用。
-- *结果*：成了我每天在用的 Git 客户端，发版由 GitHub Actions 自动构建和发布。
-
-**[骏颖机械官网](https://dgjunying.cn/zh)** · 🌐 dgjunying.cn
-- *问题*：东莞一家做聚氨酯发泡设备的小微制造企业，需要一个面向国内外客户展示产品、收集询盘的地方。
-- *做了什么*：中英双语网站，包含产品展示、应用场景、机型配置器、在线询盘和管理后台；
-  从内容整理到部署、回滚都是我一个人完成的。
-- *结果*：已正式上线。这是我在 vibe coding 时代做的第一个项目。
-
-**[心声 24 小时热评](https://github.com/HaojieHuang-Ryan/Xingsheng)** · 油猴脚本
-- *问题*：论坛的“24 小时热门评论”页面只加载一部分评论，不同帖子混在一起，也没法记录哪些已经读过。
-- *做了什么*：零依赖脚本：自动加载全部评论，按帖子分组、按点赞排序，加上目录导航和已读追踪。
-- *结果*：一次读完一整天的讨论。
-
-**个人服务器运维后台** · 自建服务，代码不公开
-- *问题*：在自己的 VPS 上维护一个小型订阅服务，每次都要 SSH 登录，手动查看服务、流量和出口质量。
-- *做了什么*：一个管理后台：用户与订阅管理、流量统计分析、出口质量探测，以及定时健康检查，
-  服务异常时自动重启。
-- *结果*：问题集中显示在一个面板上，常见故障会自动重启恢复。
-
-<p><img src="assets/server-console.png" width="100%" alt="管理后台运行总览：今日流量、活跃用户、24 小时流量趋势、五条出口的质量和健康告警"></p>
+- [GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck)：原生 macOS Git 工作台，一眼看清多个仓库的状态，有风险的操作都能先预览、可撤回。[下载](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest)
+- [骏颖机械官网](https://dgjunying.cn/zh)：为东莞一家小微制造企业做的中英双语官网，有产品展示、机型配置器和在线询盘。
+- [心声 24 小时热评](https://github.com/HaojieHuang-Ryan/Xingsheng)：油猴脚本，自动加载论坛当天的热门评论，按帖子分组，并记录读过哪些。
+- 个人服务器运维后台：自建的管理后台，管理订阅、统计流量，并定时做健康检查。
 
 大学早期的项目放在我的 [仓库列表](https://github.com/HaojieHuang-Ryan?tab=repositories) 里。
 
