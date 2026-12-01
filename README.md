@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Ryan (Haojie Huang) 👋</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=640&lines=Shipping+real+products+with+AI+agents;Based+in+Guangdong%2C+China" alt="Shipping real products with AI agents. Based in Guangdong, China.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=2F81F7&center=true&vCenter=true&width=640&lines=Shipping+real+products+with+AI+agents;Based+in+Shenzhen%2C+Guangdong%2C+China" alt="Shipping real products with AI agents. Based in Shenzhen, Guangdong, China.">
 </p>
 
 <p align="center">
@@ -36,4 +36,4 @@ Early university projects are in my [repositories](https://github.com/HaojieHuan
 
 - 📧 Email: haojiehuang139@gmail.com
 - 💬 WeChat: `Epsilon___`
-- 📍 Guangdong, China 🇨🇳
+- 📍 Shenzhen, Guangdong, China 🇨🇳
