@@ -13,16 +13,31 @@
 我是一名软件工程师。什么技术合适就用什么，和 AI 编程 Agent 一起把东西做出来。
 我在意的是：做出来的软件真的有人在用，而且上线之后依然可靠。
 
-## 🛠 业余做的小工具
+## 🛠 产品与工具
 
 | 项目 | 简介 |
 | --- | --- |
+| [BrightRiver](https://brightriver.cc/zh-hans/) | 面向独立卖家的中英双语 AI 商品文案工具，含免费每日额度、订阅与额度包及自动化发布流水线。 |
 | [GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck) | 原生 macOS Git 工作台，一眼看清多个仓库的状态，有风险的操作都能先预览、可撤回。[下载](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest) |
-| [骏颖机械官网](https://dgjunying.cn/zh) | 为东莞一家小微制造企业做的中英双语官网，有产品展示、机型配置器和在线询盘。 |
 | [心声 24 小时热评](https://github.com/HaojieHuang-Ryan/Xingsheng) | 油猴脚本，自动加载论坛当天的热门评论，按帖子分组，并记录读过哪些。 |
-| 个人服务器运维后台 | 自建的管理后台，管理订阅、统计流量，并定时做健康检查。 |
+| 个人服务器运维平台 | 自建的服务器管理与运维平台，含流量统计、自动健康检查、定时冷备和一键跨机迁移。 |
+
+## 🌐 商业网站交付
+
+| 项目 | 简介 |
+| --- | --- |
+| [CHANO Crafts 官网](https://www.chanocrafts.com/zh/) | 面向海外采购的金属工艺品定制官网，内置 3D 设计室选配、在线询盘与跟进后台。 |
+| [骏颖机械官网](https://dgjunying.cn/zh) | 为东莞一家小微制造企业做的中英双语官网，有产品展示、机型配置器和在线询盘。 |
 
 大学早期的项目放在我的 [仓库列表](https://github.com/HaojieHuang-Ryan?tab=repositories) 里。
+
+## 📊 贡献归类统计
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-zh-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contributions-zh-light.svg">
+  <img alt="2026 贡献分布" src="assets/contributions-zh-light.svg" width="100%">
+</picture>
 
 <br>
 
