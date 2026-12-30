@@ -21,7 +21,7 @@ keeps working after it ships.
 | [BrightRiver](https://brightriver.cc) | A bilingual AI copywriting tool for online sellers, with free daily quota, usage plans and an automated Cloudflare Pages shipping pipeline. |
 | [GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck) | A native macOS Git workbench that shows many repositories at a glance and makes risky operations previewable and undoable. [Download](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest) |
 | [Xinsheng 24h Hot Comments](https://github.com/HaojieHuang-Ryan/Xingsheng) | A userscript that loads a forum's daily hot comments, groups them by post and keeps track of what you've read. |
-| Self-hosted ops console | A private server management console with traffic telemetry, automated health checks, cold backups and one-command cross-host migration. |
+| BR Magic | A private server management console with traffic telemetry, automated health checks, cold backups and one-command cross-host migration. |
 
 ## 🌐 Client Websites
 

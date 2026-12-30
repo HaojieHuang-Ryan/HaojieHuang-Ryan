@@ -20,7 +20,7 @@
 | [BrightRiver](https://brightriver.cc/zh-hans/) | 面向独立卖家的中英双语 AI 商品文案工具，含免费每日额度、订阅与额度包及自动化发布流水线。 |
 | [GitDeck](https://github.com/HaojieHuang-Ryan/gitdeck) | 原生 macOS Git 工作台，一眼看清多个仓库的状态，有风险的操作都能先预览、可撤回。[下载](https://github.com/HaojieHuang-Ryan/gitdeck/releases/latest) |
 | [心声 24 小时热评](https://github.com/HaojieHuang-Ryan/Xingsheng) | 油猴脚本，自动加载论坛当天的热门评论，按帖子分组，并记录读过哪些。 |
-| 个人服务器运维平台 | 自建的服务器管理与运维平台，含流量统计、自动健康检查、定时冷备和一键跨机迁移。 |
+| BR Magic | 自建的服务器管理与运维平台，含流量统计、自动健康检查、定时冷备和一键跨机迁移。 |
 
 ## 🌐 商业网站交付
 
