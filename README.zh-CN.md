@@ -31,16 +31,6 @@
 
 大学早期的项目放在我的 [仓库列表](https://github.com/HaojieHuang-Ryan?tab=repositories) 里。
 
-## 📊 贡献归类统计
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-zh-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/contributions-zh-light.svg">
-  <img alt="2026 贡献分布" src="assets/contributions-zh-light.svg" width="100%">
-</picture>
-
-<br>
-
 📫 联系方式：
 
 - 📧 邮箱：haojiehuang139@gmail.com

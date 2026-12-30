@@ -32,16 +32,6 @@ keeps working after it ships.
 
 Early university projects are in my [repositories](https://github.com/HaojieHuang-Ryan?tab=repositories).
 
-## 📊 Activity Breakdown
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/contributions-en-light.svg">
-  <img alt="2026 Contribution Breakdown" src="assets/contributions-en-light.svg" width="100%">
-</picture>
-
-<br>
-
 📫 How to reach me:
 
 - 📧 Email: haojiehuang139@gmail.com
